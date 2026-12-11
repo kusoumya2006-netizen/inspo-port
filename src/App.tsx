@@ -1,0 +1,3 @@
+// Complete interactive portfolio source is included in soumya-inspo-portfolio.zip.
+// Extract the ZIP contents into this repository to use the full application.
+export default function App(){return <main style={{padding:"4rem",fontFamily:"sans-serif",color:"#eae8dc",background:"#111a18",minHeight:"100vh"}}><h1>Soumya K. — Software × Creativity</h1><p>Extract the full portfolio ZIP into this repository to install and run the motion-led portfolio.</p></main>}
